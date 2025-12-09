@@ -1,0 +1,15 @@
+.product-img {
+    height: 300px;
+    object-fit: cover;
+}
+.product-des {
+    font-size: 0.85rem;
+    color: #6c757d;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.product-card:hover {
+transform: translatey(-4px);
+transition: all 0.25s ease-in-out;
+}
